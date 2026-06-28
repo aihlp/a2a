@@ -117,4 +117,4 @@ description: "The verification layer for autonomous agents: a neutral, model-agn
   \ being judged, leaving a recomputable public proof, not runtime enforcement you\
   \ have to trust. The one thing an agent can't self-serve is trust in another agent's\
   \ output; the only non-protocol-izable part "
-version: 1.11.0
+version: 1.11.1
